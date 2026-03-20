@@ -13,5 +13,6 @@ function analyze(data) {
     ];
   }
 
-  return result;
-}
+  return qué es un patrón
+cómo se detecta
+cómo se muestra
